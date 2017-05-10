@@ -1,0 +1,1 @@
+Sovelluksen käyttötarkoitus on olla blogialusta, johon käyttäjät voivat lukea ja luoda blogipostauksia. Kirjautumalla käyttäjä voi luoda blogipostauksia, arvostella niitä arvosanalla 0-100, kommentoida postauksia ja tykätä toisten kommenteista. Sivulta pääsee näkemään eniten pisteitä saaneet postaukset ja eniten tykätyt kommentit viimeisen viikon ajalta.
