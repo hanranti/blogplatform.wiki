@@ -31,3 +31,8 @@
   * muita varmistuksia(esim. käyttäjä ei voi muokata toisten tykkäyksiä)
   * näkymiä
   * username validointi korjattu
+### 10.5.2017
+* 7 tuntia
+  * korjauksiin
+  * testeihin
+  * dokumentaatioon
