@@ -1,0 +1,1 @@
+![](https://github.com/hanranti/blogplatform/blob/master/doc/datamalli.png)
