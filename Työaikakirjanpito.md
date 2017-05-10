@@ -25,8 +25,9 @@
   * tykkäysten luonti ja muokkaus samalla create metodilla
   * tykkäysten keskiarvon laskenta
 ### 7.5.2017
-* 6 tuntia
+* 7 tuntia
   * blokkaamisen varmistus
   * varmistus onko käyttäjä admin
   * muita varmistuksia(esim. käyttäjä ei voi muokata toisten tykkäyksiä)
   * näkymiä
+  * username validointi korjattu
