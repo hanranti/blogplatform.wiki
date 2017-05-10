@@ -1,0 +1,1 @@
+Rspecillä testattiin kaikki luokat yksikkötesteillä. Järjestelmätason feature testit jäi tekemättä.
