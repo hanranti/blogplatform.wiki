@@ -1,0 +1,5 @@
+Etusivulta näkee blogipostaukset järjestyksessä uusin ensin. Klikkaamalla käyttäjän nimeä, pääsee näkemään käyttäjän tekemät postaukset uutuusjärjestyksessä. Yläpalkista pääsee katsomaan parhaat postaukset tai kommentit viimeisen viikon ajalta ja kirjautumaan tai luomaan uuden käyttäjätunnuksen. Klikkaamalla blogipostauksen nimeä etusivulta, parhaiden postauksien sivulta tai käyttäjän sivulta pääsee näkemään postauksen tekstiosuuden ja kommenit. Kirjautuneena blogisivulla voi arvostella postauksen, kirjoittaa kommentteja, tykätä kommenteista tai muokata ja poistaa omia kommentteja.
+
+Admin tunnuksia voi luoda vain konsolista. Admin näkee käyttäjän sivulta ja osoitteesta /users, mitkä tunnukset ovat admineita tai blokattuja. Admin voi blokata tunnuksen käyttäjän sivulta.
+
+Blokattu käyttäjä ei voi tehdä uusia postauksia, kommentoida, arvostella postauksia, tykätä kommenteista tai kirjautua sivulle.
