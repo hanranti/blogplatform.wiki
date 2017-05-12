@@ -12,7 +12,7 @@
   * kirjautumiseen 
   * bootstrapin lisäämiseen
 ### 5.5.2017
-* 4 tuntia
+* 5 tuntia
   * näkymiin
   * ratingien keskiarvon laskemiseen
   * validointiin
