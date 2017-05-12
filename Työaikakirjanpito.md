@@ -12,7 +12,7 @@
   * kirjautumiseen 
   * bootstrapin lisäämiseen
 ### 5.5.2017
-* 5 tuntia
+* 4 tuntia
   * näkymiin
   * ratingien keskiarvon laskemiseen
   * validointiin
@@ -37,6 +37,6 @@
   * testeihin
   * dokumentaatioon
 ### 12.5.2017
-* 2 tuntia
+* 3 tuntia
   * korjauksiin
   * turhat likes routet poistettu
