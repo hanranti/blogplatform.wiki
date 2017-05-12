@@ -36,3 +36,7 @@
   * korjauksiin
   * testeihin
   * dokumentaatioon
+### 12.5.2017
+* 2 tuntia
+  * korjauksiin
+  * turhat likes routet poistettu
