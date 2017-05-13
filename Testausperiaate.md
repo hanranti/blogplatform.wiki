@@ -1,3 +1,3 @@
-Rspecillä testattiin kaikki luokat yksikkötesteillä. Luokkien validoinnit ja ratingien ja likejen keskiarvot laskevat metodit sekä eniten tykätyn kommentin haku testattiin.
+Rspecillä testattiin kaikki luokat yksikkötesteinä. Luokkien validoinnit ja ratingien ja likejen keskiarvot laskevat metodit sekä eniten tykätyn kommentin haku testattiin. Blogipostauksia ja kommentteja listaavat sivut testattiin Capybaralla.
 
-Järjestelmätason feature testit jäi tekemättä.
+Integraatiotestejä ja järjestelmätason testejä olisi voinut olla enemmän.
