@@ -46,7 +46,7 @@
   * korjauksiin
   * testeihin
 ### 14.4.2017
-* 4 tuntia
+* 3 tuntia
   * näkymiin
   * korjauksiin
   * testeihin
