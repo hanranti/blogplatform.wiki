@@ -40,3 +40,13 @@
 * 3 tuntia
   * korjauksiin
   * turhat likes routet poistettu
+### 13.4.2017
+* 6 tuntia 
+  * näkymiin
+  * korjauksiin
+  * testeihin
+### 14.4.2017
+* 4 tuntia
+  * näkymiin
+  * korjauksiin
+  * testeihin
